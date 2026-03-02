@@ -1,0 +1,5 @@
+{
+  "name": "Nano Banana Image Generator",
+  "description": "A simple, clean web app to generate high-quality images using the latest Nano Banana text-to-image model.",
+  "requestFramePermissions": []
+}
